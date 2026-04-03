@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Links</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #DAFF3E 0%, #98cc08 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 40px 30px;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .profile-pic {
+            width: 90%;
+            margin-bottom: 20px;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #ffffff;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .links {
+            list-style: none;
+        }
+
+        .link-item {
+            margin-bottom: 15px;
+        }
+
+        .link-btn {
+            display: block;
+            width: 100%;
+            padding: 16px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .link-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(102, 126, 234, 0.6);
+            background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+        }
+
+        .link-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .social-links {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+        }
+
+        .social-links .link-btn {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            font-size: 14px;
+            padding: 12px 20px;
+        }
+
+        .social-links .link-btn:hover {
+            background: linear-gradient(135deg, #e91e63 0%, #9c27b0 100%);
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+                margin: 10px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="logo-1.png" alt="Profile" class="profile-pic">
+        <h1>Ashsa-SK-Team-1</h1>
+        <p class="subtitle">Creator | Designer | Visualization</p>
+
+        <ul class="links">
+            <li class="link-item">
+                <a href="https://docs.google.com/spreadsheets/d/1LiuP_e62EJzEpaAxOIuyh48Llu8DGXJdaLKt20Wo3U4/edit?usp=sharing"
+                    class="link-btn">Task Sheet</a>
+            </li>
+
+            <li class="link-item">
+                <a href="https://calendar.google.com/calendar/u/0/r/month/2026/2/1"
+                    class="link-btn">Availability</a>
+            </li>
+        
+            <li class="link-item">
+                <a href="https://discord.com/channels/1390329499966505131/1410279960496832513"
+                    class="link-btn">Discord</a>
+            </li>
+        </ul>
+
+        <div class="social-links">
+            <a href="https://ashsa.netlify.app/" class="link-btn">⭐ Website</a>
+        </div>
+    </div>
+</body>
+
+</html>
